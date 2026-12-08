@@ -1,0 +1,55 @@
+NARENDRA MEDARAMETLA
+narendramedarametla099@gmail.com
+LinkedIn: medarametla-narendra | GitHub: Nandu3213
+
+PROFESSIONAL SUMMARY
+Final-year B.Tech CSE student (2027) seeking Python development and backend engineering roles. Hands-on
+experience with REST APIs, SQL, AI automation and deployed machine learning and retrieval-augmented
+generation (RAG) applications.
+
+EDUCATION
+B.Tech, Computer Science and Engineering | CGPA: 7.60/10 | 2024–2027
+Narasaraopeta Engineering College, Narasaraopet
+Diploma, Electrical & Electronics Engineering | 66% | 2020–2023
+MPRM Polytechnic
+
+EXPERIENCE
+AI Automation & Agent Engineering Intern | Jun 2026 – Jul 2026
+Datavalley India Pvt. Ltd. (in collaboration with APSCHE) | Remote
+• Built AI-driven n8n automation workflows, integrating APIs and services to streamline repetitive tasks.
+• Applied prompt engineering to refine AI agent behavior and explored generative AI in agent-based
+automation pipelines.
+
+TECHNICAL SKILLS
+Languages: Python, SQL | Problem solving: DSA; 20+ LeetCode problems solved
+AI/ML: Scikit-learn, Random Forest, XGBoost, SHAP, Generative AI, RAG, LangChain, FastEmbed, Prompt
+Engineering, AI Agents
+Backend & Data: FastAPI, REST APIs, Streamlit, n8n, MySQL, SQLite, PostgreSQL, Supabase (pgvector)
+Tools: Git, GitHub, VS Code, MySQL Workbench, Google Colab
+
+PROJECTS
+Predictive Maintenance System | Python, FastAPI, XGBoost, SHAP | 2026
+GitHub | Live Demo
+• Trained Random Forest and XGBoost classifiers on the synthetic UCI AI4I 2020 benchmark (10,000 records);
+tuned decision thresholds on a validation split.
+• Random Forest held-out test results: 99.47% accuracy, 0.965 ROC-AUC, 0.840 F1 and 72.4% failure recall.
+• Integrated Isolation Forest, SHAP, maintenance recommendations, SQLite history and PDF reports in a
+FastAPI dashboard deployed on Render.
+CampusMind AI | Python, RAG, Gemini, Supabase, Streamlit | 2026
+GitHub | Live Demo
+• Developed a document-grounded academic assistant using Gemini, LangChain, FastEmbed and Supabase
+pgvector for semantic retrieval and source-referenced answers.
+• Added smart notes, quizzes, flashcards and persistent study conversations; deployed on Streamlit
+Community Cloud.
+Personal Finance Tracker | Python, MySQL | 2024
+GitHub
+• Built a CLI expense tracker with MySQL persistence, balance computation and monthly/category-wise
+summaries.
+Student Result Management System | Python | 2024
+GitHub
+• Built a CLI application to store, update and retrieve marks with CSV persistence for 50+ records.
+
+CERTIFICATIONS
+• Google Cloud Generative AI (L4G / Skills Boost) | 45-hour course, 22 skill badges | Jan 2026
+• AI Automation Workshop, 10000 Coders | Jul 2026; HacXLerate 2026 (byteXL) | Round 1 participation
+• Internet of Things (NPTEL); Python Programming Certificate; SQL for Beginners
