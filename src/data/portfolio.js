@@ -101,7 +101,7 @@ export const projects = [
         height: 711,
       },
     ],
-    demo: 'https://predictive-maintenance-system-t7y6.onrender.com/',
+    demo: 'https://predictive-maintenance-system-lac.vercel.app/',
     github: 'https://github.com/Nandu3213/Predictive-Maintenance-System',
   },
   {
